@@ -2,6 +2,8 @@
 
 A 100% client-side video and audio converter built with **SvelteKit (Svelte 5 Runes)**, **Tailwind CSS**, and **self-hosted FFmpeg.wasm**. All media processing runs locally inside your browser’s WebAssembly virtual filesystem (**MEMFS**)—no files are ever uploaded to a server.
 
+**Live Demo:** [minimediaconverter.netlify.app/](https://minimediaconverter.netlify.app/) 
+
 ## Features
 
 - **5 Local Conversion Workflows**
